@@ -1,0 +1,73 @@
+{
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "train_rows": 80000,
+  "test_rows": 20000,
+  "total_rows": 100000,
+  "positive_rate": 0.47314,
+  "feature_columns": [
+    "read_length",
+    "gc_content",
+    "n_count",
+    "n_fraction",
+    "mean_phred",
+    "kmer_windows",
+    "low_kmer_windows",
+    "low_kmer_fraction",
+    "mean_kmer_count",
+    "min_kmer_count",
+    "max_kmer_count"
+  ],
+  "feature_importance": {
+    "read_length": 0.0,
+    "gc_content": 0.010366167061550252,
+    "n_count": 9.636446171095903e-05,
+    "n_fraction": 3.810669607950236e-05,
+    "mean_phred": 0.007985050702464,
+    "kmer_windows": 0.0,
+    "low_kmer_windows": 0.2535248970288797,
+    "low_kmer_fraction": 0.29360935862523585,
+    "mean_kmer_count": 0.1040919061738308,
+    "min_kmer_count": 0.2530329937225814,
+    "max_kmer_count": 0.07725515552766765
+  },
+  "confusion_matrix": [
+    [
+      10537,
+      0
+    ],
+    [
+      0,
+      9463
+    ]
+  ],
+  "classification_report": {
+    "0": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 10537.0
+    },
+    "1": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 9463.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20000.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20000.0
+    }
+  }
+}
